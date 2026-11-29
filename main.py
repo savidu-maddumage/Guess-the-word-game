@@ -3,7 +3,7 @@ import random
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from uuid import uuid4
 
-WORDS = ["apple", "chair", "grape", "plant", "smile", "crane", "brick", "cloud"]
+WORDS = ["apple", "chair", "grape", "plant", "smile", "crane", "brick", "cloud","clear", "flame", "globe", "house", "jelly", "knife", "lemon", "mango", "night", "ocean", "piano", "queen", "river", "stone", "table", "uncle", "vivid", "water", "xenon", "yacht", "zebra"]
 MAX_GUESSES = 6
 GAMES = {}
 
